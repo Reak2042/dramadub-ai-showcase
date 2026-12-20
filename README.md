@@ -76,4 +76,4 @@ Measured on Windows 11 (x64) with an 8 GB NVIDIA RTX 4060:
 DramaDub AI is proprietary commercial software. This repository is a public product showcase only and does not distribute application source code.  
 Third-party open-source components bundled in the Windows installer are acknowledged in the installer's `THIRD_PARTY_NOTICES.txt` and `LICENSE.txt`.
 
-**Inquiries & Commercial Licensing:** *[Insert your official website / contact email / Telegram]*
+**Inquiries & Commercial Licensing:** *[Gmail: thavoreakeng@gmail.com / Telegram: @engthavoreak]*
